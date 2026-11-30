@@ -1,110 +1,86 @@
-# Crypto Moonboys
+# Crypto Moonboys × Graffiti Kings
 
-Crypto Moonboys is the public creator umbrella for turning raw identity, street culture, character worlds, community, AI tools and public proof into lasting creative momentum.
+## STOP SWIPING. GET UP. START CREATING.
 
-It comes from the Graffiti Kings / GKniftyHEADS line of street-art culture and carries that thinking into modern creator systems: websites, wiki pages, games, mascots, lore, optional blockchain ownership, AI-assisted workflows and community-built worlds.
+**Street art. Characters. Music. Games. Creator-owned worlds.**
 
-Crypto Moonboys is not just a game, NFT collection, wiki, token project or chatbot. Those are tools inside the bigger system.
+Crypto Moonboys is the Graffiti Kings creator umbrella and shared universe. The GK Grid brings together the places to create, find your crew, play, explore the stories and build something of your own.
 
-## Who
+The mission comes from decades of street-art practice and youth projects: a short workshop can spark an idea, but creators need somewhere to keep going afterwards. The ambition is a digital youth club and global creative launchpad that never closes its doors.
 
-Crypto Moonboys is for creators, artists, builders, collectors, gamers, project owners and complete beginners who want to build something recognisable.
+Build a character, write a track, design a toy, create a clothing line, make an arcade game or develop your own world. Games, NFTs, AI and blockchain support that work.
 
-There are two main routes:
+**[Enter Crypto Moonboys](https://cryptomoonboys.com/) · [Start creating](https://cryptomoonboys.com/ai-user.html) · [Explore the Wiki](https://cryptomoonboys.com/search.html)**
 
-- **Build a Moonboy identity** — create or develop a character-led identity that can become lore, art, products, campaigns, games, community and a public creator world.
-- **Build with what you already have** — use the Crypto Moonboys / SWARMSY method for an existing artist name, brand, product, business, music project, mascot, campaign or idea.
+## Two ways to begin
 
-The simple idea:
+**Build around a GK Moonboy or Flygirl.** Develop a character identity, choose your crew and give that character a world: art, stories, music, products, games and a community. Start with the [Moonboy Builder](https://cryptomoonboys.com/moonboy-builder.html) and the [WAX onboarding guide](https://cryptomoonboys.com/join-us-on-the-wax-blockchain.html).
 
-> Raw idea -> identity -> signal -> proof -> reputation -> community -> opportunity.
+**Bring your own identity.** An artist name, band, brand, business, mascot or original character can have its own world and connections within Crypto Moonboys. Start through the [AI Creator Studio](https://cryptomoonboys.com/ai-user.html). You do not need a Moonboy, an NFT or a SWARMSY installation to begin this route.
 
-## History
+## Explore the current project
 
-Crypto Moonboys grows out of Graffiti Kings culture: real-world street art, character identity, public visibility, repetition, crews, reputation and creative action.
+| Place | What it is for |
+| --- | --- |
+| [AI Creator Studio](https://cryptomoonboys.com/ai-user.html) | A portable SPARKY starter and campaign brief for your chosen browser AI: develop characters, clans, artwork, campaigns and a first creator Wiki. Save your project files to continue later. |
+| [SPARKY website chat](https://cryptomoonboys.com/swarmsy.html) | Telegram-authenticated conversations for creator projects, campaigns and published Moonboys canon. The page also links to the separate PC workspace. |
+| [SWARMSY Wiki Search](https://cryptomoonboys.com/search.html) | Public article search, category browsing and Ask SWARMSY answers grounded in the published Wiki. No Telegram sign-in is required for public Wiki search. |
+| [My Moonboy](https://cryptomoonboys.com/my-moonboy.html) | Your identity, progression and personal activity dashboard. |
+| [Battle Chamber](https://cryptomoonboys.com/community.html) | Factions, missions, crew progress, Daily WTF signals, leader power and Clan Operations where enabled. |
+| [Arcade](https://cryptomoonboys.com/games/index.html) | Games, leaderboards and Telegram-linked progression. Competitive scores and persistent XP are verified by the server. |
+| [Moonpet OS](https://cryptomoonboys.com/moonpet-game.html) | The Moonpet game and care experience within the wider Moonboys world. |
+| [Lumina’s Waterfront](https://cryptomoonboys.com/games/block-topia/waterfront/) | A Block Topia district with roaming characters, faction leaders, landmarks and interactive exploration. Entry follows the page’s Telegram and faction checks. |
+| [The Crypto Moonboys story](https://cryptomoonboys.com/wiki/crypto-moonboys.html) | The story-led entrance to the cast, factions, Year 3008, wider realms and timeline. |
+| [Project dashboard](https://cryptomoonboys.com/dashboard.html) | Project information and the connections between published Wiki pages. |
 
-That history matters because the project is not built around empty internet hype. It comes from the same mechanics that made graffiti, street art, mascots, music scenes and underground campaigns memorable:
+Features have their own access and availability rules. A visible reward catalogue or roadmap does not mean every reward, operation, NFT drop, burn or forge route is active.
 
-- a tag becomes identity;
-- a character becomes a signal;
-- a wall becomes proof;
-- repetition becomes recognition;
-- community turns a mark into culture.
+## SWARMSY and SPARKY: choose the right entry point
 
-The Moonboys carry that street-level logic into Web3, AI, public archives, games and creator-led worldbuilding without replacing the original graffiti history.
+There are three connected but distinct experiences:
 
-## Current
+- **Browser AI starter:** the public Creator Studio gives you a brief to use in the AI service you choose. Its image tools, file handling and other capabilities depend on that service.
+- **Website chat and search:** the website runs Telegram-authenticated SPARKY chat and a separate public Wiki research experience. Published source material supplies the project context.
+- **SWARMSY PC workspace:** [SWARMSY-Ai](https://github.com/Crypto-Moonboys/SWARMSY-Ai) is the optional AnythingLLM-based creator workspace, with SPARKY guidance, project documents, starter replies and creator packs. It needs its own installation and configured local or API model.
 
-The current public build is centred on the main website:
+Your private PC workspace does not automatically sync with the website or another AI service. Move the project files you choose. Local models depend on your hardware; API providers can require credentials and charge for use. Image generation and external actions require working, configured tools.
 
-- Website and wiki: https://cryptomoonboys.com/
-- SWARMSY page: https://cryptomoonboys.com/swarmsy.html
-- ChatGPT prompt page: https://cryptomoonboys.com/gpt-users.html
-- SWARMSY-Ai source: https://github.com/Crypto-Moonboys/SWARMSY-Ai
+## Community, knowledge and publishing
 
-Current active layers include:
+**Create with a crew.** Factions connect characters, artists and players through shared activity. The [Battle Chamber](https://cryptomoonboys.com/community.html) is the starting point for current faction choices and operations.
 
-- public wiki and canon documentation;
-- Moonboy identity and faction architecture;
-- GKniftyHEADS and wider Crypto Moonboys lore;
-- Arcade, XP and Telegram-linked progression experiments;
-- SWARMSY, a customised AnythingLLM creator workspace;
-- SPARKY, the guided operator for identity, proof, campaigns and next actions;
-- prompt packs and starter workflows for users who do not know what to ask AI yet;
-- proof-first publishing rules so drafts, claims, results and canon do not get mixed up.
+**Ask from published evidence.** Wiki search, website SPARKY and the community Wiki bot use published project sources. The [public Brain feed](https://cryptomoonboys.com/brain-feed/index.json) makes published material available to integrations. Waterfront NPC knowledge also includes generated local evidence packs; model answers must not invent missing canon.
 
-SPARKY is the graffiti-king style helper inside the system. It is designed to help people choose a lane, create a message, build a mascot or mark, plan lawful local proof, echo it online and keep moving.
+**Build your own contribution.** The Creator Studio brief walks through a character or campaign, an editable Wiki, public sharing and a proposal for main-Wiki pages. Preparing a draft is separate from publishing it. Community contributions and official canon follow review.
 
-## Future
+**Keep the jobs separate.** The wider project separates the Brain’s records, SAM’s research and editorial drafts, Doctor’s repair work, and SWARMSY/SPARKY’s creator assistance. A draft, a proposed fix and a verified published result are different states.
 
-The future direction is to make Crypto Moonboys easier for normal users to build with.
+The [SWARMSY repository](https://github.com/Crypto-Moonboys/SWARMSY-Ai#sparkybot-in-gkniftyheads) documents the GKniftyHEADS Wiki assistant using the `@FCUKDABOT` Telegram handle and its scheduled community welcome.
 
-Planned direction includes:
+## Your work and your rights
 
-- clearer beginner onboarding;
-- stronger Moonboy and faction pages;
-- better creator prompt packs;
-- improved SPARKY workflows;
-- stronger proof logs and records;
-- more useful Arcade and XP routes;
-- more public wiki canon;
-- more character biographies and universe pages;
-- better developer contribution paths;
-- more ways for users to turn characters, art, brands and ideas into public proof.
+You retain the rights to the original IP you bring. GK character use follows the published creator terms; a story connection does not transfer ownership of someone else’s character or the wider brands.
 
-The bigger aim is simple: make it easier for people to become active creators, not just passive followers.
+For qualifying unique 1/1 characters, the published terms describe the character licence and the holder’s royalties. Creator ownership and acceptance into official shared canon are separate. Read the [project and ownership guide](https://cryptomoonboys.com/about.html) before commercial use.
 
-## Why
+**Make work. Share it. Help other creators build.**
 
-The internet gave everyone a voice, but not everyone has an identity.
+## Source repositories
 
-Most people can post, launch, mint, stream, sell or ask AI for content, but they still struggle with the hard questions:
+| Repository | Responsibility |
+| --- | --- |
+| [Crypto-Moonboys.github.io](https://github.com/Crypto-Moonboys/Crypto-Moonboys.github.io) | Main website, Wiki, shared interface, games, Telegram-linked web systems and Cloudflare Worker source. |
+| [SWARMSY-Ai](https://github.com/Crypto-Moonboys/SWARMSY-Ai) | AnythingLLM-based creator workspace, SPARKY guidance and Telegram Wiki bot integration. |
+| [.github](https://github.com/Crypto-Moonboys/.github) | This organisation profile. |
 
-- Who am I in public?
-- What do I represent?
-- Why should anyone remember me?
-- What is my symbol, mascot, message or mark?
-- What proof have I actually made?
-- How do I turn one idea into momentum?
+For development, read the target repository’s README and agent instructions first. Work in a focused branch and PR, preserve authentication and progression contracts, and report the checks actually run. The website’s [runtime image pipeline](https://github.com/Crypto-Moonboys/Crypto-Moonboys.github.io/blob/main/docs/runtime-image-pipeline.md) requires registered masters and generated runtime derivatives for new raster artwork.
 
-Crypto Moonboys exists to help answer those questions through identity, culture, community, public proof and practical tools.
+Check repository runbooks and current release evidence for deployment status. Source code, a merged PR and a verified production release are separate milestones.
 
-The operating rule is:
+---
 
-> Break the mould, not the law.
+**Put the phone down. Claim your faction. Build your world.**
 
-Crypto Moonboys studies the energy of street art, underground campaigns, mascot culture, character worlds and creator movements, then turns that energy into lawful, buildable workflows people can use today.
+[Start creating](https://cryptomoonboys.com/ai-user.html) · [Find your crew](https://cryptomoonboys.com/community.html) · [Read the universe](https://cryptomoonboys.com/wiki/crypto-moonboys.html)
 
-## Repositories
-
-Key repositories in this organisation:
-
-- **Crypto-Moonboys.github.io** — public website, wiki, canon, pages, games and web systems.
-- **SWARMSY-Ai** — customised AnythingLLM fork with SPARKY, creator workflows and local-first project planning.
-
-## Start Here
-
-- Visit the public site: https://cryptomoonboys.com/
-- Read SWARMSY: https://cryptomoonboys.com/swarmsy.html
-- Use the no-install ChatGPT prompt page: https://cryptomoonboys.com/gpt-users.html
-- Explore the source repos and issues if you want to help build.
+*Profile reviewed: 30 November 2026.*
